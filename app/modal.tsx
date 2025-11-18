@@ -7,7 +7,20 @@ import { ThemedView } from '@/components/themed-view';
 export default function ModalScreen() {
   return (
     <ThemedView style={styles.container}>
-      <ThemedText type="title">This is a modal</ThemedText>
+      <ThemedView style={styles.titleContainer}>
+        <ThemedText type="title">Your recipes are ready!</ThemedText>
+      </ThemedView>
+      <ThemedView style={styles.descriptionContainer}>
+        <ThemedText type="default">
+          Discover, cook, and save your favorite recipes.
+        </ThemedText>
+        <ThemedText type="default">
+          From quick meals to gourmet creations,
+        </ThemedText>
+        <ThemedText type="default">
+          your next delicious meal is just a tap away.
+        </ThemedText>
+      </ThemedView>
       <Link href="/" dismissTo style={styles.link}>
         <ThemedText type="link">Go to home screen</ThemedText>
       </Link>
@@ -26,4 +39,14 @@ const styles = StyleSheet.create({
     marginTop: 15,
     paddingVertical: 15,
   },
+  titleContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    marginBottom: 16,
+  },
+  descriptionContainer: {
+    gap: 4,
+    marginTop: 16,
+  }
 });
